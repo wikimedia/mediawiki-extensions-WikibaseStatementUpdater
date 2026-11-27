@@ -2,7 +2,8 @@
 	"@metadata": {
 		"authors": [
 			"Eduardo Addad de Oliveira",
-			"Eduardoaddad"
+			"Eduardoaddad",
+			"Felipe L. Ewald"
 		]
 	},
 	"wsu-extension-name": "Atualizador de declaração do Wikibase",
@@ -31,5 +32,6 @@
 	"wsu-batchtable-value": "Valor",
 	"wsu-batchtable-status": "Status",
 	"wsu-js-batchtable-status": "$1% concluído. {{PLURAL:$2|0=|1=$2 falhou.|$2 falharam.}}",
-	"apihelp-wikibasestatementupdater-summary": "Gerenciar os conjuntos do Atualizador de Declarações Wikibase"
+	"apihelp-wikibasestatementupdater-summary": "Gerenciar os conjuntos do Atualizador de Declarações Wikibase",
+	"apihelp-wikibasestatementupdater-param-batch": "ID do lote"
 }
