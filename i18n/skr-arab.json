@@ -1,10 +1,35 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"wsu-desc": "Wikibase بیانات اپ ڈیٹ تے شامل کرݨ ݙوہائیں کیتے آلہ",
+	"wsu-special-wikibasestatementupdater": "بیانات وݙے پیمانے تے اپ ڈیٹ کرو",
+	"wsu-wsu-batch-title": "بیچ ناں",
+	"wsu-wsu-batch-contents": "Quick Statements V1 فارمیٹ وچ حکم",
+	"wsu-wsu-error": "حکم پرکھ کائنی سڳیا: $1",
+	"wsu-wsu-error-linetooshort": "سطر $1 ٻہوں چھوٹی ہے۔",
+	"wsu-wsu-error-noqualifiers": "کوالیفائر اڄاں معاون کائنی۔",
+	"wsu-wsu-error-onlyq": "صرف Q-آئٹم معاون ہن۔",
+	"wsu-wsu-error-unsupportedcommand": "نامعلوم حکم۔",
+	"wsu-your-batches": "{{GENDER:|تساں}} ہیٹھلے بیچ بݨائے ہن:",
+	"wsu-unknown-batch": "نامعلوم بیچ",
+	"wsu-goback": "فہرست تے واپس ونڄو",
+	"wsu-start": "(ول) ترمیم شروع کرو",
+	"wsu-stop": "ترمیم روکو",
+	"wsu-updater-api-failure": "API جواب پرکھ کائنی سڳیا",
+	"wsu-updater-ambiguous-update": "خصوصیت دے کئی بیانات ہن",
+	"wsu-give-permission": "ایں آلے کوں {{GENDER:|تہاݙی}} طرفوں ترمیم کرݨ دی اجازت لوڑیندی ہے۔ [[$1|اجازتاں ݙیو]]۔",
+	"wsu-create-batch": "نواں بیچ بݨاؤ",
+	"wsu-command-P": "خصوصیت",
 	"wsu-batchtable-subject": "موضوع",
 	"wsu-batchtable-command": "کمانڈ",
-	"wsu-batchtable-status": "حیثیت"
+	"wsu-batchtable-id": "ID",
+	"wsu-batchtable-value": "قیمت",
+	"wsu-batchtable-status": "حیثیت",
+	"wsu-js-batchtable-status": "$1% مکمل۔ {{PLURAL:$2|0=|$2 ناکام۔}}",
+	"apihelp-wikibasestatementupdater-summary": "Wikibase Statement Updater بیچ سنبھالو",
+	"apihelp-wikibasestatementupdater-param-batch": "بیچ id"
 }
